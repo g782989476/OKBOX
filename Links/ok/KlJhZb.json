@@ -1,8 +1,12 @@
 {
   "lives": [
     {
+      "name": "CCTV直播",
+      "url": "https://gh-proxy.com/https://github.com/zwrt/IPTV/raw/refs/heads/Files/CCTV.m3u"
+    },
+    {
       "name": "裤佬TV直播",
-      "url": "https://live.445569.xyz/live.m3u"
+      "url": "https://https://iptv.445569.xyz/live.m3u"
     },
     {
       "name": "VBTV直播",
